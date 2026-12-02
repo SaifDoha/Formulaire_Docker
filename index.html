@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestion des étudiants</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Gestion des étudiants</h1>
+
+  <!-- Formulaire -->
+  <form id="form">
+    <h2 id="titre">Ajouter un étudiant</h2>
+    <input type="hidden" id="id">
+    <input id="nom" placeholder="Nom" required>
+    <input id="prenom" placeholder="Prénom" required>
+    <input id="email" type="email" placeholder="Email" required>
+    <select id="filiere" required>
+      <option value="">Filière</option>
+      <option>ILISI</option>
+      <option>GI</option>
+      <option>GE</option>
+      <option>GM</option>
+      <option>IRSI</option>
+    </select>
+    <button type="submit" id="bouton">Ajouter</button>
+    <button type="button" id="annuler" hidden>Annuler</button>
+  </form>
+
+  <!-- Liste -->
+  <h2>Liste des étudiants</h2>
+  <table>
+    <thead>
+      <tr><th>Nom</th><th>Prénom</th><th>Email</th><th>Filière</th><th>Actions</th></tr>
+    </thead>
+    <tbody id="liste"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
