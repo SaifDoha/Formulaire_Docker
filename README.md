@@ -2,6 +2,8 @@
 
 Un formulaire pour ajouter, modifier et supprimer des étudiants. Les données restent dans le navigateur (localStorage). La page est servie par nginx dans un conteneur.
 
+**[Essayer en ligne](https://saifdoha.github.io/Formulaire_Docker/)**
+
 ## Lancer
 
 ```bash
